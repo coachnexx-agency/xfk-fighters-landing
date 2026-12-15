@@ -112,6 +112,20 @@
   });
 
   // ===========================================================
+  // 4b) VÍDEO ÚLTIMA VELADA — botón de sonido
+  // ===========================================================
+  document.querySelectorAll("[data-sound]").forEach(function (btn) {
+    var video = btn.parentElement.querySelector("video");
+    if (!video) return;
+    btn.addEventListener("click", function () {
+      video.muted = !video.muted;
+      if (!video.muted) video.play();
+      btn.textContent = video.muted ? "🔇 ACTIVAR SONIDO" : "🔊 SILENCIAR";
+      btn.setAttribute("aria-label", video.muted ? "Activar sonido" : "Silenciar");
+    });
+  });
+
+  // ===========================================================
   // 5) SCROLL REVEAL
   // ===========================================================
   var revealEls = document.querySelectorAll(".reveal");

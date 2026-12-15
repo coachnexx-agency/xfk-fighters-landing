@@ -383,50 +383,106 @@ a{ text-decoration: none; color: inherit; }
 .info-card-body h3{ margin-bottom: .5rem; }
 
 /* ===========================================================
-   CARTELERA
+   ÚLTIMA VELADA (vídeo + galería)
    =========================================================== */
-.cartelera{ background: var(--black); }
+.recap{ background: var(--black); }
 
-.fights-grid{
+.recap-feature{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
-  align-items: start;
-  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
   margin-top: 3rem;
 }
 
-.fight-card{
-  background: var(--black-soft);
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 6px;
+.recap-video-wrap{
   position: relative;
-  overflow: hidden;
-}
-.fight-card--main{
-  border-color: var(--gold);
-  margin-bottom: 1.5rem;
-}
-
-.fight-poster{
   width: 100%;
-  aspect-ratio: 7 / 10;
-  object-fit: contain;
+  max-width: 340px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 40px rgba(200, 30, 40, .35);
   background: var(--black-soft);
+}
+.recap-video{
   display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+.recap-sound{
+  position: absolute;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 999px;
+  padding: .55rem 1.1rem;
+  background: rgba(10, 10, 10, .75);
+  color: var(--white);
+  font-family: var(--font-title);
+  font-size: 1rem;
+  letter-spacing: .08em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.recap-sound:hover{ background: var(--gold); }
+
+.recap-text{ text-align: center; }
+.recap-number{
+  font-family: var(--font-title);
+  font-size: clamp(5rem, 16vw, 8rem);
+  line-height: .9;
+  color: var(--gold);
+}
+.recap-number-label{
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  letter-spacing: .08em;
+  margin-bottom: 1.2rem;
+}
+.recap-lead{
+  color: var(--grey);
+  font-size: 1rem;
+  max-width: 440px;
+  margin: 0 auto .8rem;
+}
+.recap-lead--strong{ color: var(--white); font-weight: 700; margin-bottom: 1.6rem; }
+
+.recap-gallery{
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 62%;
+  gap: .9rem;
+  margin-top: 3rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: .6rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) transparent;
+}
+.recap-photo{
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 6px;
+  scroll-snap-align: start;
+  transition: transform .3s ease;
 }
 
-.fight-tag{
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 1;
-  background: var(--gold);
-  color: var(--black);
-  font-family: var(--font-title);
-  font-size: .75rem;
-  letter-spacing: .1em;
-  padding: .3rem 1rem;
-  clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+@media (min-width: 700px){
+  .recap-feature{ grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .recap-video-wrap{ margin-right: 0; }
+  .recap-text{ text-align: left; }
+  .recap-lead{ margin-left: 0; }
+  .recap-gallery{
+    grid-auto-flow: row;
+    grid-template-columns: repeat(5, 1fr);
+    overflow: visible;
+  }
+  .recap-photo:hover{ transform: translateY(-6px); }
 }
 
 /* ===========================================================
@@ -588,12 +644,6 @@ a{ text-decoration: none; color: inherit; }
   .promoter{ width: 300px; }
 
   .info-grid{ grid-template-columns: repeat(3, 1fr); }
-  .fights-grid{ grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (min-width: 900px){
-  .fights-grid{ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .fight-card--main{ max-width: 640px; margin-left: auto; margin-right: auto; }
 }
 
 /* -------- Trim vertical rhythm below desktop so the page doesn't feel like one long narrow scroll -------- */
