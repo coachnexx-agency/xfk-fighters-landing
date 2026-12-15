@@ -15,7 +15,7 @@
   // ===========================================================
   // 2) CUENTA ATRÁS — edita la fecha/hora del evento
   // ===========================================================
-  var EVENT_DATE = new Date("2026-09-26T18:00:00");
+  var EVENT_DATE = new Date("2027-01-30T18:00:00+01:00");
 
   var tickerContents = document.querySelectorAll(".ticker-content");
   var REPEATS = 6;
