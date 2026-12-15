@@ -577,19 +577,111 @@ a{ text-decoration: none; color: inherit; }
   color: var(--white);
 }
 
-.final-price{
-  font-family: var(--font-body);
-  font-weight: 600;
-  color: var(--grey);
-  font-size: 1rem;
-  letter-spacing: .1em;
+/* -------- Tarjetas de precio -------- */
+.price-cards{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem;
+  width: 100%;
+  max-width: 520px;
 }
-.final-price span{
+.price-card{
+  background: rgba(10, 10, 10, .72);
+  border: 1px solid rgba(200, 30, 40, .55);
+  border-top: 4px solid var(--gold);
+  border-radius: 6px;
+  padding: 1rem .6rem 1.1rem;
+  text-align: center;
+}
+.price-type{
   font-family: var(--font-title);
-  color: var(--gold);
   font-size: 1.6rem;
-  margin-left: .3rem;
+  letter-spacing: .08em;
+  color: var(--white);
+  line-height: 1;
 }
+.price-label{
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  color: var(--grey);
+  margin-top: .6rem;
+}
+.price-amount{
+  font-family: var(--font-title);
+  font-size: clamp(3rem, 12vw, 4rem);
+  line-height: 1;
+  color: var(--gold-bright);
+}
+.price-door{
+  font-size: .8rem;
+  color: var(--grey);
+  margin-top: .3rem;
+}
+.price-door span{ color: var(--white); font-weight: 700; }
+
+.btn-buy--venue{ margin-top: 1.4rem; font-size: 1.15rem; padding: .9rem 2rem; }
+
+/* -------- Barra fija de compra -------- */
+.sticky-buy{
+  position: fixed;
+  z-index: 490;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
+  background: rgba(10, 10, 10, .94);
+  border-top: 2px solid var(--gold);
+  backdrop-filter: blur(6px);
+  transform: translateY(110%);
+  transition: transform .3s ease;
+}
+.sticky-buy.is-visible{ transform: translateY(0); }
+.sticky-buy-text{
+  font-family: var(--font-title);
+  font-size: 1.25rem;
+  letter-spacing: .05em;
+  line-height: 1.05;
+  color: var(--white);
+}
+.sticky-buy-text span{
+  display: block;
+  font-family: var(--font-body);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: var(--gold-bright);
+}
+.sticky-buy-btn{
+  flex-shrink: 0;
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  letter-spacing: .08em;
+  color: var(--black);
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  padding: .7rem 1.6rem;
+  border-radius: 4px;
+}
+body.has-sticky-buy .floating-contact{ bottom: 5.2rem; transition: bottom .3s ease; }
+
+@media (min-width: 700px){
+  .sticky-buy{
+    left: 50%;
+    right: auto;
+    bottom: 1rem;
+    width: min(520px, calc(100% - 2rem));
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    transform: translate(-50%, 140%);
+  }
+  .sticky-buy.is-visible{ transform: translate(-50%, 0); }
+  body.has-sticky-buy .floating-contact{ bottom: 1.5rem; }
+}
+
 
 .footer-contact{ margin-top: .4rem; color: var(--grey); }
 .footer-contact a{ text-decoration: underline; text-underline-offset: 2px; }

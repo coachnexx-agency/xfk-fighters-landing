@@ -126,6 +126,33 @@
   });
 
   // ===========================================================
+  // 4c) BARRA FIJA DE COMPRA — aparece al pasar la portada y se
+  //     esconde cuando se ve el bloque final de compra
+  // ===========================================================
+  var stickyBuy = document.querySelector(".sticky-buy");
+  var heroEl = document.querySelector(".hero");
+  var finalEl = document.querySelector(".final-cta");
+
+  function updateStickyBuy() {
+    if (!stickyBuy || !heroEl) return;
+    var pastHero = heroEl.getBoundingClientRect().bottom < 0;
+    var finalVisible = finalEl && finalEl.getBoundingClientRect().top < window.innerHeight &&
+      finalEl.getBoundingClientRect().bottom > 0;
+    var show = pastHero && !finalVisible;
+    stickyBuy.classList.toggle("is-visible", show);
+    stickyBuy.setAttribute("aria-hidden", show ? "false" : "true");
+    var btn = stickyBuy.querySelector("a");
+    if (btn) btn.setAttribute("tabindex", show ? "0" : "-1");
+    document.body.classList.toggle("has-sticky-buy", show);
+  }
+
+  if (stickyBuy) {
+    window.addEventListener("scroll", updateStickyBuy, { passive: true });
+    window.addEventListener("resize", updateStickyBuy);
+    updateStickyBuy();
+  }
+
+  // ===========================================================
   // 5) SCROLL REVEAL
   // ===========================================================
   var revealEls = document.querySelectorAll(".reveal");
