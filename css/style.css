@@ -320,7 +320,6 @@ a{ text-decoration: none; color: inherit; }
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 6px;
-  filter: grayscale(100%) contrast(1.1);
 }
 
 .venue-feature-caption{
