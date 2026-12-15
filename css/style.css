@@ -373,7 +373,7 @@ a{ text-decoration: none; color: inherit; }
   background: var(--black);
 }
 .info-photo--face{
-  object-position: center top;
+  object-position: center 38%;
 }
 .info-photo--singer{
   object-position: center 22%;
