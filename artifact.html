@@ -1,0 +1,215 @@
+<title>XFK Fighters Championship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  :root{ color-scheme: dark; }
+  body{ background: #0a0a0a; }
+</style>
+
+<!-- ============ CONTACTO FLOTANTE (fijo en toda la página) ============ -->
+<div class="floating-contact" aria-label="Contacto rápido">
+  <a href="https://www.instagram.com/xtreme.fighters.kontact?stkn=MWV6eGRxY2ZoZDZudw%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="fc-btn" aria-label="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.1 0 4.1.06 1.1.05 1.8.2 2.5.5.7.3 1.2.6 1.8 1.2.6.6.9 1.1 1.2 1.8.3.7.4 1.4.5 2.5.05 1 .06 1.4.06 4.1s0 3.1-.06 4.1c-.05 1.1-.2 1.8-.5 2.5-.3.7-.6 1.2-1.2 1.8-.6.6-1.1.9-1.8 1.2-.7.3-1.4.4-2.5.5-1 .05-1.4.06-4.1.06s-3.1 0-4.1-.06c-1.1-.05-1.8-.2-2.5-.5-.7-.3-1.2-.6-1.8-1.2-.6-.6-.9-1.1-1.2-1.8-.3-.7-.4-1.4-.5-2.5C2 15.1 2 14.7 2 12s0-3.1.06-4.1c.05-1.1.2-1.8.5-2.5.3-.7.6-1.2 1.2-1.8.6-.6 1.1-.9 1.8-1.2.7-.3 1.4-.4 2.5-.5C8.9 2 9.3 2 12 2zm0 2c-2.6 0-2.9 0-4 .06-.9.04-1.4.18-1.7.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.8-.3 1.7C4.3 9.1 4.3 9.4 4.3 12s0 2.9.06 4c.04.9.18 1.4.3 1.7.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.8.26 1.7.3 1.1.05 1.4.06 4 .06s2.9 0 4-.06c.9-.04 1.4-.18 1.7-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.8.3-1.7.05-1.1.06-1.4.06-4s0-2.9-.06-4c-.04-.9-.18-1.4-.3-1.7-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.8-.26-1.7-.3C14.9 4.3 14.6 4.3 12 4.3zm0 3.4a4.3 4.3 0 1 1 0 8.6 4.3 4.3 0 0 1 0-8.6zm0 2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6zm5.5-2.6a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg>
+  </a>
+</div>
+
+<!-- ============ 1. HERO ============ -->
+<header class="hero" id="hero">
+  <!-- IMG: fondo hero — usa el cartel de la velada (peleadores en el octágono), en B&N/alto contraste -->
+  <img class="hero-bg ph-img" src="images/hero-bg.jpg" alt="" data-placeholder="FONDO HERO">
+  <div class="hero-overlay"></div>
+  <div class="hero-diagonal"></div>
+
+  <div class="hero-content">
+    <p class="hero-kicker text-metal">XFK FIGHTERS CHAMPIONSHIP</p>
+
+    <h1 class="hero-title">AQUÍ NO SE VE<br>EL COMBATE.<br>SE SIENTE.</h1>
+    <p class="hero-desc">Una noche. Un solo lugar. Asegura tu entrada ya.</p>
+
+    <a href="#" class="btn-buy btn-buy--hero" data-buy>QUIERO MI ENTRADA</a>
+    <p class="hero-warning">⚠ Ahorra 5€ comprando ahora · Quedan pocas</p>
+  </div>
+</header>
+
+<!-- ============ TICKER — cuenta atrás en directo ============ -->
+<div class="ticker" aria-label="Cuenta atrás para el evento">
+  <div class="ticker-track">
+    <span class="ticker-content"></span>
+    <span class="ticker-content" aria-hidden="true"></span>
+  </div>
+</div>
+
+<!-- ============ 2. INFO DEL EVENTO ============ -->
+<section class="info reveal">
+  <div class="section-inner">
+    <h2 class="section-title">TODO LISTO PARA LA GUERRA</h2>
+
+    <figure class="venue-feature">
+      <img class="venue-feature-img ph-img" src="images/venue.jpg" alt="Pabellón San Rafael" data-placeholder="FOTO PABELLÓN">
+      <figcaption class="venue-feature-caption">
+        <h3>PABELLÓN SAN RAFAEL</h3>
+        <p>Los Barrios (Cádiz) &nbsp;·&nbsp; 26 de septiembre de 2026</p>
+        <p class="info-schedule">Apertura de puertas 18:00h &nbsp;·&nbsp; Comienzo 19:00h</p>
+      </figcaption>
+    </figure>
+
+    <div class="info-grid">
+
+      <div class="info-card info-card--photo">
+        <img class="info-photo ph-img" src="images/bar.jpg" alt="Barra de bebidas" data-placeholder="FOTO BARRA">
+        <div class="info-card-body">
+          <h3>BARRA</h3>
+          <p>Bebida toda la noche. Sin colas, sin esperas.</p>
+        </div>
+      </div>
+
+      <div class="info-card info-card--photo">
+        <img class="info-photo info-photo--singer ph-img" src="images/guest-singer.jpg" alt="Don José en concierto" data-placeholder="DON JOSÉ">
+        <div class="info-card-body">
+          <h3>CONCIERTO EN DIRECTO</h3>
+          <p>DON JOSÉ</p>
+        </div>
+      </div>
+
+      <div class="info-card info-card--photo">
+        <img class="info-photo info-photo--face ph-img" src="images/guest-speaker.png" alt="Rubén García, speaker" data-placeholder="RUBÉN GARCÍA">
+        <div class="info-card-body">
+          <h3>SPEAKER</h3>
+          <p>RUBÉN GARCÍA</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. CARTELERA ============ -->
+<section class="cartelera reveal" id="cartelera">
+  <div class="section-inner">
+    <h2 class="section-title">CARTELERA OFICIAL</h2>
+    <p class="section-kicker">QUINCE COMBATES. UNA SOLA NOCHE.</p>
+
+    <article class="fight-card fight-card--main">
+      <span class="fight-tag">COMBATE ESTELAR</span>
+      <img class="fight-poster ph-img" src="images/fight-1.jpg" alt="Álvaro Torres vs Adrián Benítez — 80kg K-1, combate neo profesional, título Xtreme Fighters Kontact" data-placeholder="CARTEL COMBATE ESTELAR">
+    </article>
+
+    <div class="fights-grid">
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-2.jpg" alt="Paolo Franchesco vs Ihab Serghini — 80kg Kick Boxing" data-placeholder="CARTEL COMBATE 2">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-3.jpg" alt="Miguel Lagomazzini vs Mayron Maider — 85kg K-1" data-placeholder="CARTEL COMBATE 3">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-4.jpg" alt="Mohamed Amine Lahrach vs Yeray Vivancos — 62kg K-1" data-placeholder="CARTEL COMBATE 4">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-5.jpg" alt="Tomás Fernández vs Raúl Bornes — 63kg Kick Boxing" data-placeholder="CARTEL COMBATE 5">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-6.jpg" alt="Pepe Jimenez vs Ayman Jaouani — 66kg K-1" data-placeholder="CARTEL COMBATE 6">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-7.jpg" alt="Manuel Ramírez vs Aitor Corpas — 68kg K-1" data-placeholder="CARTEL COMBATE 7">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-8.jpg" alt="Javier García vs Ángel Jiménez — 58kg Kick Boxing" data-placeholder="CARTEL COMBATE 8">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-9.jpg" alt="Cristopher Aragón vs Jesus Márquez — 51kg Kick Boxing" data-placeholder="CARTEL COMBATE 9">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-10.jpg" alt="Rodrigo Cantón vs Ibrahim Carmona — 54kg Kick Boxing" data-placeholder="CARTEL COMBATE 10">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-11.jpg" alt="Carlos Domínguez vs José Navas — 65kg Kick Boxing" data-placeholder="CARTEL COMBATE 11">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-12.jpg" alt="Mohamed Hichou vs Abderrahim Boughaba — 70kg K-1" data-placeholder="CARTEL COMBATE 12">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-13.jpg" alt="Thais Torkington vs Natalia Cardenas — 62kg Kick Boxing" data-placeholder="CARTEL COMBATE 13">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-14.jpg" alt="Andrei Lustin vs Raúl de los Santos — 87kg Kick Boxing" data-placeholder="CARTEL COMBATE 14">
+      </article>
+
+      <article class="fight-card">
+        <img class="fight-poster ph-img" src="images/fight-15.jpg" alt="Marco Antonio Ruiz vs Jonathan Martínez — 63kg Kick Boxing" data-placeholder="CARTEL COMBATE 15">
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. PROMOTORES ============ -->
+<section class="promoters reveal">
+  <div class="section-inner">
+    <h2 class="section-title section-title--small">UN EVENTO CREADO POR</h2>
+    <div class="promoters-grid">
+
+      <div class="promoter">
+        <img class="promoter-photo ph-img" src="images/creator-1.jpg" alt="Luis Familiar Rodríguez" data-placeholder="FOTO LUIS FAMILIAR">
+        <span class="promoter-name">LUIS FAMILIAR RODRÍGUEZ</span>
+        <img class="promoter-logo ph-img" src="images/creator-1-logo.jpg" alt="Centro Deportivo Chon-Ji Algeciras" data-placeholder="LOGO CHON-JI">
+      </div>
+
+      <div class="promoter">
+        <img class="promoter-photo ph-img" src="images/creator-2.png" alt="Francisco José Téllez Muñoz" data-placeholder="FOTO CREADOR 2">
+        <span class="promoter-name">FRANCISCO JOSÉ TÉLLEZ MUÑOZ</span>
+        <img class="promoter-logo ph-img" src="images/creator-2-logo.jpg" alt="FTM Franky Kick" data-placeholder="LOGO FTM FRANKY KICK">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. CIERRE / CTA FINAL ============ -->
+<section class="final-cta reveal">
+  <img class="final-bg ph-img" src="images/final-bg.jpg" alt="" data-placeholder="FONDO CIERRE">
+  <div class="final-overlay"></div>
+  <div class="hero-diagonal hero-diagonal--alt"></div>
+  <div class="section-inner final-inner">
+    <h2 class="final-title">NO QUEDA TIEMPO.<br>ASEGURA TU SITIO.</h2>
+    <p class="final-price">ANTICIPADA <span>25€</span> &nbsp;·&nbsp; TAQUILLA <span>30€</span></p>
+    <a href="#" class="btn-buy btn-buy--final" data-buy>COMPRAR ENTRADA AHORA</a>
+    <p class="hero-warning">⚠ Ahorra 5€ comprándola ya</p>
+  </div>
+</section>
+
+<div class="ticker" aria-label="Cuenta atrás para el evento">
+  <div class="ticker-track">
+    <span class="ticker-content"></span>
+    <span class="ticker-content" aria-hidden="true"></span>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="sponsors">
+    <img class="sponsors-strip ph-img" src="images/sponsors-strip.png" alt="Colaboran: Clínica Virgen del Carmen, Active Control, Román, Tomillero, Ayuntamiento de Los Barrios, Fight Fitness, Arabia Restaurante, FAKR, Damong, Nagar, Pesta del Moral, Isabel Navarro Clínica Dental, Carl's Jr., Ginnevra Urban Music Bar, Clemente, La Esquina" data-placeholder="LOGOS PATROCINADORES">
+  </div>
+  <p>© 2026 XFK FIGHTERS CHAMPIONSHIP — Todos los derechos reservados.</p>
+  <p class="footer-contact">
+    <button type="button" class="copy-link" data-copy="Kontac360@gmail.com">Kontac360@gmail.com</button>
+    &nbsp;·&nbsp;
+    <a href="https://wa.me/34661350020" target="_blank" rel="noopener">661 350 020</a> / <a href="https://wa.me/34675327997" target="_blank" rel="noopener">675 327 997</a>
+  </p>
+</footer>
+
+<script src="js/script.js"></script>
