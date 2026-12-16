@@ -4,7 +4,7 @@
   // ===========================================================
   // 1) ENLACE DE COMPRA — venta de entradas en Eventbrite
   // ===========================================================
-  var TICKET_URL = "https://www.eventbrite.es/e/xtreme-fighters-kontact-tickets-2001315910763";
+  var TICKET_URL = "https://www.eventbrite.es/e/xtreme-fighters-kontact-tickets-2006914160278?aff=oddtdtcreator";
 
   document.querySelectorAll("[data-buy]").forEach(function (btn) {
     btn.setAttribute("href", TICKET_URL);
